@@ -1,0 +1,6 @@
+{
+  "name": "PXLART Creative Studio - Violet Case Study",
+  "description": "Case study presentation website for Parham Norouzi and the Violet Digital Ecosystem team, built by PXLART.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
